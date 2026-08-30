@@ -156,6 +156,26 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 
 .hero-sub { margin-top: 26px; font-size: 20px; color: var(--navy-200); max-width: 540px; }
+
+/* --- Hero: story structure --- */
+.hero-title.hero-question { font-size: 46px; max-width: 560px; }
+.hero-answer { margin-top: 22px; font-size: 24px; font-weight: 600; color: #fff; max-width: 560px; line-height: 1.5; }
+.hero-answer strong { color: var(--accent-300); font-weight: 700; }
+.hero-modules {
+  margin-top: 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
+  font-size: 18px; font-weight: 700; color: var(--accent-400);
+}
+.hero-modules i { color: rgba(255,255,255,0.35); font-style: normal; }
+.hero-statement {
+  margin-top: 26px; font-size: 30px; font-weight: 700; color: #fff; line-height: 1.4;
+  border-top: 1px solid rgba(255,255,255,0.12);
+  padding-top: 24px; max-width: 560px;
+}
+.hero-statement .accent-word {
+  background: linear-gradient(to left, var(--accent-300), var(--accent-400), var(--accent-500));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+
 .hero-cta { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px; }
 .hero-phone { margin-top: 28px; display: inline-flex; align-items: center; gap: 12px; color: var(--navy-200); font-weight: 600; font-size: 18px; transition: color 0.2s; }
 .hero-phone:hover { color: #fff; }
@@ -452,6 +472,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .process-grid { grid-template-columns: repeat(3, 1fr); }
   .process-grid::before { display: none; }
   .hero-title { font-size: 44px; }
+  .hero-title.hero-question { font-size: 40px; }
+  .hero-statement { font-size: 26px; }
+  .hero-answer { font-size: 21px; }
   .head > h2 { font-size: 34px; }
   .float-chip.chip-2 { left: -3%; }
   .float-chip.chip-5 { right: -3%; }
@@ -472,6 +495,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 @media (max-width: 640px) {
   .section { padding: 60px 0; }
   .hero-title { font-size: 34px; }
+  .hero-title.hero-question { font-size: 30px; }
+  .hero-answer { font-size: 19px; margin-top: 18px; }
+  .hero-modules { font-size: 16px; }
+  .hero-statement { font-size: 23px; margin-top: 20px; padding-top: 18px; }
   .hero-sub { font-size: 17px; }
   .head > h2 { font-size: 28px; }
   .cta-inner h2 { font-size: 34px; }
