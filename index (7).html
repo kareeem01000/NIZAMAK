@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نظامك | برامج وأنظمة مخصصة لبزنسك</title>
+  <meta name="description" content="نظامك بنصمم ونطور برامج وأنظمة مخصصة 100% حسب طبيعة شغلك — من برامج المحلات والمطاعم والمصانع إلى ERP وCRM وPOS والمواقع والتطبيقات." />
+  <meta name="keywords" content="برامج مخصصة,تصميم برامج,برامج شركات,ERP مصر,برنامج حسابات,برنامج مخازن,برنامج مبيعات,POS,CRM,برنامج HR,تصميم ERP,برامج للمصانع,برامج للمطاعم,برامج للمحلات,شركة برمجيات مصر,تطوير برامج" />
+  <meta name="theme-color" content="#0b1526" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kareeem01000.github.io/NIZAMAK/" />
+  <meta property="og:title" content="نظامك | برامج وأنظمة مخصصة لبزنسك" />
+  <meta property="og:description" content="برامج وأنظمة مخصصة 100% حسب طبيعة شغلك — ERP وCRM وPOS ومواقع وتطبيقات." />
+  <meta property="og:locale" content="ar_EG" />
+  <style>
+    /* mobile menu panel is anchored to the right edge in RTL, so it must slide out to the right
+       (translateX(-110%) left ~55px of it covering the page on phones) */
+    @media (max-width: 640px) {
+      .nav-links { transform: translateX(110%); }
+      .nav-links.open { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="float-whatsapp" aria-hidden="true">
+    <a href="https://wa.me/201000889309?text=%D8%A7%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%86%D8%B8%D8%A7%D9%85%20%D9%85%D8%AE%D8%B5%D8%B5" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب" class="whatsapp-fab">
+      <svg viewBox="0 0 24 24" class="fab-icon" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span class="fab-ping"></span>
+    </a>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="التنقل الرئيسي">
+      <a href="#top" class="brand">
+        <span class="brand-mark">ن</span>
+        <span class="brand-text">
+          <span class="brand-name">نظامك</span>
+          <span class="brand-latin">NIZAMAK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#solutions">حلولنا</a></li>
+        <li><a href="#why">ليه نظامك؟</a></li>
+        <li><a href="#about">عن نظامك</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost nav-wa" href="https://wa.me/201000889309" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" class="ic" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          واتساب
+        </a>
+        <a href="#contact" class="btn btn-primary">اطلب نظامك</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-grid"></div>
+        <div class="hero-glow glow-1"></div>
+        <div class="hero-glow glow-2"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="dot"></span>شركة برمجيات مصرية — حلول مخصصة</span>
+
+          <!-- 1 · The problem, as the owner feels it -->
+          <h1 class="hero-title hero-question">
+            لسه شغلك متوزع بين
+            <span class="block">Excel ودفاتر وواتساب؟</span>
+          </h1>
+
+          <!-- 2 · The answer -->
+          <p class="hero-answer">
+            خلّي شغلك كله في <strong>نظام واحد</strong> معمول مخصوص ليك.
+          </p>
+
+          <!-- 3 · What's inside -->
+          <div class="hero-modules">
+            <span>مبيعات</span><i>•</i><span>مخازن</span><i>•</i><span>حسابات</span><i>•</i><span>موظفين</span><i>•</i><span>عملاء</span><i>•</i><span>تقارير</span>
+          </div>
+
+          <!-- 4 · The brand statement -->
+          <p class="hero-statement">
+            نظامك <span class="accent-word">مش برنامج جاهز</span>. ده <span class="accent-word">نظامك إنت</span>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary btn-lg">
+              ابدأ مشروعك
+              <svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-7 7 7-7 7"/></svg>
+            </a>
+            <a href="https://wa.me/201000889309" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+              <svg viewBox="0 0 24 24" class="ic" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              كلّمنا على واتساب
+            </a>
+          </div>
+          <a href="tel:01000889309" class="hero-phone">
+            <span class="phone-icon"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <span dir="ltr">01000889309</span>
+          </a>
+        </div>
+
+        <!-- Hero visual -->
+        <div class="hero-visual">
+          <div class="dashboard">
+            <div class="dash-top">
+              <span class="dash-dot"></span><span class="dash-dot"></span><span class="dash-dot"></span>
+              <span class="dash-label">نظامك · Dashboard</span>
+            </div>
+            <div class="dash-cards">
+              <div class="dash-card">
+                <span class="muted">مبيعات اليوم</span>
+                <strong data-count="12480">0</strong>
+                <em class="up">▲ 12%</em>
+              </div>
+              <div class="dash-card">
+                <span class="muted">الفواتير</span>
+                <strong data-count="386">0</strong>
+                <em class="up">▲ 8%</em>
+              </div>
+              <div class="dash-card">
+                <span class="muted">العملاء</span>
+                <strong data-count="1204">0</strong>
+                <em class="up">▲ 4%</em>
+              </div>
+            </div>
+            <div class="dash-chart">
+              <div class="chart-head">
+                <span class="muted">إيرادات الشهر</span>
+                <span class="chart-cur">EGP</span>
+              </div>
+              <svg viewBox="0 0 140 30" class="spark" preserveAspectRatio="none">
+                <path d="M0,22 20,19 40,24 60,14 80,17 100,7 120,11 140,4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <div class="bars">
+                <span style="height:38%"></span><span style="height:62%"></span><span style="height:45%"></span><span style="height:78%"></span><span style="height:55%"></span><span style="height:92%"></span><span style="height:70%"></span><span style="height:84%"></span><span style="height:60%"></span><span style="height:96%"></span>
+              </div>
+            </div>
+            <div class="dash-bottom">
+              <div class="dash-cell"><span class="muted">أفضل صنف</span><strong>عصير طبيعي</strong><div class="meter"><i style="width:82%"></i></div></div>
+              <div class="dash-cell"><span class="muted">الحالة</span><span class="status"><i class="ok"></i>POS</span><span class="status"><i class="ok"></i>Inventory</span></div>
+            </div>
+          </div>
+
+          <span class="float-chip chip-1">ERP</span>
+          <span class="float-chip chip-2">POS</span>
+          <span class="float-chip chip-3">Sales</span>
+          <span class="float-chip chip-4">Inventory</span>
+          <span class="float-chip chip-5">Accounting</span>
+          <span class="float-chip chip-6">HR</span>
+        </div>
+      </div>
+      <div class="hero-fade"></div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-ic t1"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <strong>100% مخصص</strong>
+          <span>مصمم على حسب شغلك</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ic t2"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <strong>بدون اشتراك شهري إجباري</strong>
+          <span>امتلك نظامك بدون التزام شهري</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ic t3"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <strong>دعم فني</strong>
+          <span>مساعدة ومتابعة بعد التشغيل</span>
+        </div>
+        <div class="trust-item">
+          <span class="trust-ic t4"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span>
+          <strong>قابل للتطوير</strong>
+          <span>نظامك يكبر مع نمو شغلك</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- From idea to system -->
+    <section class="section idea" id="about">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">الفكرة للنظام</span>
+          <h2>أي فكرة عندك... <span class="acc">نقدر نحولها لنظام.</span></h2>
+          <p>نظامك مجبركش تغيّر شغلك عشان يتناسب مع البرنامج. بالعكس — البرنامج بيتصمم عشان يناسب شغلك.</p>
+        </div>
+
+        <div class="card idea-card">
+          <div class="toggle" role="tablist" aria-label="قبل وبعد">
+            <button class="toggle-btn is-active" data-state="before" role="tab" aria-selected="true">قبل</button>
+            <button class="toggle-btn" data-state="after" role="tab" aria-selected="false">بعد</button>
+          </div>
+
+          <div class="idea-title-before is-before" data-idea-label>قبل نظامك</div>
+          <div class="idea-grid" id="ideaGrid" data-grid="before"></div>
+
+          <p class="idea-note">البرنامج بيتصمم عشان يناسب شغلك. ←</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">خدماتنا</span>
+          <h2>بنبني أي نظام <span class="acc">تحتاجه شغلك.</span></h2>
+          <p>من حل صغير لحد منصة متكاملة — كل خدمة بننفذها مخصوص على حسب احتياجك.</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Solutions / Industries -->
+    <section class="section solutions" id="solutions">
+      <div class="container">
+        <div class="head center dark">
+          <span class="eyebrow dark">حلولنا</span>
+          <h2>مش مهم شغلك إيه... <span class="accl">المهم إن النظام يتعمل مخصوص ليه.</span></h2>
+          <p>اختار نوع الشغلك وشوف موديولات النظام اللي بنبنيها مخصوص ليه.</p>
+        </div>
+
+        <div class="ind-tabs" role="tablist" aria-label="الصناعات" id="indTabs"></div>
+        <div class="ind-panel" id="indPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Customization -->
+    <section class="section custom">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">100% مخصص</span>
+          <h2>مش إنت اللي تتأقلم مع البرنامج...<br><span class="acc">البرنامج هو اللي يتأقلم معاك.</span></h2>
+          <p>البرنامج الجاهز بيجبرك تشتغل بطريقته. نظامك بيتعمل على طريقة شغلك.</p>
+        </div>
+
+        <div class="custom-grid">
+          <div class="comp-card bad">
+            <div class="comp-head"><span class="c-ic bad-ic"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></span><h3>البرنامج الجاهز</h3></div>
+            <ul id="badList"></ul>
+          </div>
+          <div class="comp-card good">
+            <div class="comp-head"><span class="c-ic good-ic"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></span><h3>نظامك</h3></div>
+            <ul id="goodList"></ul>
+          </div>
+        </div>
+
+        <div class="center mt"><a href="#contact" class="btn btn-primary btn-lg">صمّم نظامك</a></div>
+      </div>
+    </section>
+
+    <!-- ERP -->
+    <section class="section erp">
+      <div class="container erp-grid">
+        <div class="erp-copy">
+          <div class="head start">
+            <span class="eyebrow">أنظمة المؤسسات</span>
+            <h2>كبر شغلك من غير <span class="acc">ما تكبر الفوضى.</span></h2>
+            <p>ERP متكامل بيدير كل أقسام شركتك من منصة واحدة — مبيعات، مشتريات، مخزون، حسابات، وموظفين.</p>
+          </div>
+          <div class="chip-cloud" id="erpChips"></div>
+          <div class="note-box">
+            <span class="n-ic"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span>
+            <div><strong>كل حاجة في مكان واحد</strong><p>مفيش أكتر من برنامج لكل قسم — نظام واحد، بيانات واحدة، تقارير واحدة.</p></div>
+          </div>
+        </div>
+        <div class="dashboard-wrap">
+          <span class="erp-tag">ERP متكامل</span>
+          <div class="dashboard small">
+            <div class="dash-top"><span class="dash-dot"></span><span class="dash-dot"></span><span class="dash-dot"></span><span class="dash-label">نظامك · ERP</span></div>
+            <div class="dash-cards">
+              <div class="dash-card"><span class="muted">مبيعات اليوم</span><strong>12,480</strong><em class="up">▲ 12%</em></div>
+              <div class="dash-card"><span class="muted">الفواتير</span><strong>386</strong><em class="up">▲ 8%</em></div>
+              <div class="dash-card"><span class="muted">العملاء</span><strong>1,204</strong><em class="up">▲ 4%</em></div>
+            </div>
+            <div class="dash-chart"><div class="chart-head"><span class="muted">إيرادات الشهر</span></div><svg viewBox="0 0 140 30" class="spark" preserveAspectRatio="none"><path d="M0,22 20,18 40,23 60,13 80,16 100,6 120,10 140,3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+            <div class="dash-bottom">
+              <div class="dash-cell"><span class="muted">أفضل صنف</span><strong>عصير طبيعي</strong><div class="meter"><i style="width:82%"></i></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Showcase -->
+    <section class="section demo">
+      <div class="container">
+        <div class="head center dark">
+          <span class="eyebrow dark">جرّب النظام</span>
+          <h2>واجهة بسيطة... <span class="accl">بس تقدر بكل حاجة.</span></h2>
+          <p>أنظمة بتعرض شغلك بوضوح، وتخلي كل بياناتك قدامك في لمحة.</p>
+        </div>
+
+        <div class="demo-tabs" role="tablist" aria-label="شاشات النظام" id="demoTabs"></div>
+        <div class="demo-window" id="demoWindow" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process-sec">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">طريقة الشغل</span>
+          <h2>من أول فكرة... <span class="acc">لحد النظام شغال.</span></h2>
+          <p>خطوات واضحة وبسيطة، بنبدأ فيها من فهم شغلك ونخلص لما نحولها لك لنظام جاهز.</p>
+        </div>
+        <div class="process-grid" id="processGrid"></div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">ليه نظامك؟</span>
+          <h2>ليه تختار <span class="acc">نظامك؟</span></h2>
+          <p>لأن شغلك مش بيشتغل زي أي حد تاني، فمش بيستاهل برنامج زي أي حد تاني.</p>
+        </div>
+        <div class="why-grid" id="whyGrid"></div>
+      </div>
+    </section>
+
+    <!-- Ideas -->
+    <section class="section ideas">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">أفكار بنقدر نحولها لأنظمة</span>
+          <h2>أفكار مشتغالة <span class="acc">عشان شغلك.</span></h2>
+          <p>دي أمثلة على أنواع الأنظمة اللي بنبنيها من الصفر — وكل واحد بيتعدل بالكامل على حسب احتياجك.</p>
+        </div>
+        <div class="ideas-grid" id="ideasGrid"></div>
+        <p class="hint">ده مجرد مثال بسيط — لو عندك فكرة تانية، احكيلنا وهنقدرها.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="container">
+        <div class="head center">
+          <span class="eyebrow">أسئلة شائعة</span>
+          <h2>عندك أسئلة؟ <span class="acc">جاوبناها.</span></h2>
+          <p>واجه أسئلة بتتكرر كتير. ولو سؤالك مش موجود، كلمنا واتساب وردنا هيجيلك.</p>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="cta" id="contact">
+      <div class="cta-bg"><div class="hero-grid"></div><div class="hero-glow glow-1"></div><div class="hero-glow glow-2"></div></div>
+      <div class="container cta-inner">
+        <span class="eyebrow dark"><span class="dot"></span>جاهزين نبدأ معاك</span>
+        <h2>عندك فكرة؟<br><span class="highlight">خلّيها نظام.</span></h2>
+        <p>احكيلنا شغلك محتاج إيه، وإحنا نحوله لحل برمجي معمول مخصوص ليك.</p>
+        <div class="hero-cta">
+          <a href="https://wa.me/201000889309" target="_blank" rel="noopener" class="btn btn-primary btn-lg">ابدأ مشروعك</a>
+          <a href="https://wa.me/201000889309" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+            <svg viewBox="0 0 24 24" class="ic" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            تواصل واتساب
+          </a>
+        </div>
+        <a href="tel:01000889309" class="hero-phone light">
+          <span class="phone-icon"><svg viewBox="0 0 24 24" class="ic" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span dir="ltr">01000889309</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand"><span class="brand-mark">ن</span><span class="brand-text"><span class="brand-name">نظامك</span><span class="brand-latin">NIZAMAK</span></span></a>
+        <p>التكنولوجيا على مقاس شغلك.</p>
+        <p class="muted-sm">بنبني برامج وأنظمة مخصصة 100% — مش برنامج جاهز، ده نظامك إنت.</p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul class="footer-links">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#solutions">حلولنا</a></li>
+          <li><a href="#why">ليه نظامك؟</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معنا</h4>
+        <ul class="footer-links">
+          <li><a href="tel:01000889309" class="mono">01000889309</a></li>
+          <li><a href="https://wa.me/201000889309" target="_blank" rel="noopener">واتساب</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 نظامك. جميع الحقوق محفوظة.</p>
+      <p class="muted-sm">مصنوع في مصر</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
