@@ -194,6 +194,8 @@
 @media (max-width: 640px){
   .hero-copy > *{ animation-duration: 760ms; }
   .live-book{ margin-top: 26px; }
+  /* the dock already carries the WhatsApp action, so the round FAB would sit on top of it */
+  .float-whatsapp{ display: none !important; }
 }
 
 /* ---------- reduced motion: everything simply is ---------- */
